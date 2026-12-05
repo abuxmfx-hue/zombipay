@@ -1,0 +1,1 @@
+Render sozlamalari:\nBuild: pip install -r requirements.txt\nStart: python bot.py\nEnvironment: BOT_TOKEN, ADMIN_ID, COMMISSION_PERCENT=1\nBu bot buyurtma so‘rovlarini qayd qiladi; avtomatik karta to‘lovi uchun litsenziyali provayder API kerak.\n
